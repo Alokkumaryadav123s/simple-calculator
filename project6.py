@@ -1,0 +1,45 @@
+# python program to create a simple calculator
+ #function for opration 
+#user input
+# 3 steps to build calculator program
+# #function to add two numbers
+def add(num1, num2):
+    return num1 + num2
+    
+#function to subtract two numbers
+def sub(num1, num2):
+    return num1 - num2
+#function to multiply two numbers
+def mul(num1, num2):
+    return num1 * num2
+#function to divide two numbers
+def div(num1, num2):
+    return num1 / num2
+#function to multiply two numbeers
+def avg(num1, num2):
+    return (num1 + num2) /2
+#steo-2: user input
+print("please select a opration:\n "\
+      "1.add\n"\
+      "2.sub\n"\
+      "3.mul\n"\
+      "4.div\n"\
+      "5.avg\n")
+select = int(input("enter opration from 1,2,3,4,5:"))
+number1 = int(input("enter first number:"))
+number2 = int(input("enter second number:"))
+#step-3: print the result
+if select == 1:
+    print(number1,"+",number2,"=",add(number1,number2))
+elif select == 2:
+    print(number1,"-",number2,"=",sub(number1,number2))
+elif select == 3:
+    print(number1,"*",number2,"=",mul(number1,number2))
+elif select == 4:
+    print(number1,"/",number2,"=",div(number1,number2))
+elif select == 5:
+    print(number1,"avg",number2,"=",avg(number1,number2))
+else:
+    print("invalid opration! please select again")
+
+    
